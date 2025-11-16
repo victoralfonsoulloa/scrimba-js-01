@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basketball Scoreboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div>
+        <h3 class="board-title">HOME</h3>
+        <div class="home-score">
+          <p class="home-score__text" id="score-home">0</p>
+        </div>
+        <div class="home-score-btn-container">
+          <button
+            class="home-score-btn"
+            id="btn-1-home"
+            onclick="increaseHomeScoreOne()"
+          >
+            +1
+          </button>
+          <button
+            class="home-score-btn"
+            id="btn-2-home"
+            onclick="increaseHomeScoreTwo()"
+          >
+            +2
+          </button>
+          <button
+            class="home-score-btn"
+            id="btn-3-home"
+            onclick="increaseHomeScoreThree()"
+          >
+            +3
+          </button>
+        </div>
+      </div>
+      <div>
+        <h3 class="board-title">GUEST</h3>
+        <div class="home-score">
+          <p class="home-score__text" id="score-guest">0</p>
+        </div>
+        <div class="home-score-btn-container">
+          <button
+            class="home-score-btn"
+            id="btn-1-guest"
+            onclick="increaseGuestScoreOne()"
+          >
+            +1
+          </button>
+          <button
+            class="home-score-btn"
+            id="btn-2-guest"
+            onclick="increaseGuestScoreTwo()"
+          >
+            +2
+          </button>
+          <button
+            class="home-score-btn"
+            id="btn-3-guest"
+            onclick="increaseGuestScoreThree()"
+          >
+            +3
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="reset-container">
+      <button class="reset-btn" onclick="resetScores()">Reset Game</button>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>

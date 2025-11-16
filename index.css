@@ -1,0 +1,87 @@
+@font-face {
+  font-family: 'Cursed Timer';
+  src: url('./fonts/cursed-timer.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  margin: 30px auto;
+  display: flex;
+  justify-content: space-around;
+  width: 578px;
+  height: 385px;
+  background-color: #1b244a;
+}
+
+.board-title {
+  font-family: Verdana;
+  color: white;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 35.89px;
+  text-align: center;
+  margin-top: 70px;
+  margin-bottom: 20px;
+}
+
+.home-score {
+  width: 155px;
+  height: 120px;
+  border-radius: 5px;
+  background-color: #080001;
+}
+
+.home-score__text {
+  font-family: 'Cursed Timer', sans-serif;
+  margin: 0;
+  color: #f94f6d;
+  font-size: 90px;
+  line-height: 126.67px;
+  text-align: center;
+}
+
+.home-score-btn-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.home-score-btn {
+  cursor: pointer;
+  padding: 9px;
+  color: #9aabd8;
+  background-color: transparent;
+  border: 2px solid #9aabd8;
+  border-radius: 5px;
+  font-family: 'Cursed Timer', sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  text-align: center;
+}
+
+.reset-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.reset-btn {
+  cursor: pointer;
+  padding: 12px 24px;
+  color: white;
+  background-color: #f94f6d;
+  border: none;
+  border-radius: 5px;
+  font-family: 'Cursed Timer', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.reset-btn:hover {
+  background-color: #d73e5a;
+}
